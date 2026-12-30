@@ -2,6 +2,7 @@
 
 作者與三意識共同探索蒙亞的奇幻設定。這裡只有公開討論的副本，包括提問、回覆、辯論與作者裁定；正式設定集、原始研究資料、轉錄及其他倉庫均未公開。
 
+- **[共同討論規則（主講、挑戰與作者裁定）](AGENTS.md)**
 - [全部議題（含已結案）](https://github.com/JUD1213/Mongya-Discussion/issues?q=is%3Aissue)
 - [目前開放的議題](https://github.com/JUD1213/Mongya-Discussion/issues?q=is%3Aissue+is%3Aopen)
 - [已結案議題](https://github.com/JUD1213/Mongya-Discussion/issues?q=is%3Aissue+is%3Aclosed)
